@@ -1,3 +1,4 @@
+import { assetPath } from "../lib/asset";
 export const products = [
   {
     name: "COQ RÔTI",
@@ -5,7 +6,7 @@ export const products = [
     description:
       "Golden roasted chicken, seasoned with our signature herbs and slowly cooked to perfection.",
     price: "10,90 €",
-    image: "/images/coq-roti.jpg",
+    image: assetPath("/images/coq-roti.jpg"),
   },
   {
     name: "COQ RÔTI",
@@ -13,7 +14,7 @@ export const products = [
     description:
       "Our signature whole roasted chicken, rich in flavour and beautifully caramelised.",
     price: "11,90 €",
-    image: "/images/coq-signature.jpg",
+    image: assetPath("/images/coq-signature.jpg"),
   },
   {
     name: "COQ RÔTI DEMI",
@@ -21,7 +22,7 @@ export const products = [
     description:
       "A delicious half roasted chicken, perfectly seasoned and freshly served.",
     price: "6,50 €",
-    image: "/images/coq-demi.jpg",
+    image: assetPath("/images/coq-demi.jpg"),
   },
   {
     name: "COQ PILON",
@@ -29,7 +30,7 @@ export const products = [
     description:
       "Three tender chicken drumsticks, roasted until beautifully golden.",
     price: "3,90 €",
-    image: "/images/coq-pilon.jpg",
+    image: assetPath("/images/coq-pilon.jpg"),
   },
   {
     name: "COQ CUISSES",
@@ -37,6 +38,6 @@ export const products = [
     description:
       "Juicy roasted chicken thighs with a delicious golden finish.",
     price: "3,50 €",
-    image: "/images/coq-cuisses.jpg",
+    image: assetPath("/images/coq-cuisses.jpg"),
   },
 ] as const;
