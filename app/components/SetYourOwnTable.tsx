@@ -1,3 +1,4 @@
+import { assetPath } from "../lib/asset";
 
 "use client";
 
@@ -40,7 +41,7 @@ const dishes: Dish[] = [
     name: "COQ RÔTI",
     description: "Our classic whole roasted chicken, beautifully golden.",
     price: 1090,
-    image: "/images/coq-roti.jpg",
+    image: assetPath("/images/coq-roti.jpg"),
     category: "From the roast",
   },
   {
@@ -48,7 +49,7 @@ const dishes: Dish[] = [
     name: "COQ RÔTI SIGNATURE",
     description: "Our signature whole chicken, rich in flavour.",
     price: 1190,
-    image: "/images/coq-signature.jpg",
+    image: assetPath("/images/coq-signature.jpg"),
     category: "From the roast",
   },
   {
@@ -56,7 +57,7 @@ const dishes: Dish[] = [
     name: "COQ DEMI",
     description: "Half roasted chicken, tender and full of flavour.",
     price: 650,
-    image: "/images/coq-demi.jpg",
+    image: assetPath("/images/coq-demi.jpg"),
     category: "From the roast",
   },
   {
@@ -64,7 +65,7 @@ const dishes: Dish[] = [
     name: "COQ PILON",
     description: "Three tender chicken drumsticks, roasted until golden.",
     price: 390,
-    image: "/images/coq-pilon.jpg",
+    image: assetPath("/images/coq-pilon.jpg"),
     category: "From the roast",
   },
   {
@@ -72,7 +73,7 @@ const dishes: Dish[] = [
     name: "COQ CUISSES",
     description: "Juicy roasted chicken thighs with herbs and spices.",
     price: 350,
-    image: "/images/coq-cuisses.jpg",
+    image: assetPath("/images/coq-cuisses.jpg"),
     category: "From the roast",
   },
 ];
