@@ -1,33 +1,96 @@
+
 @import "tailwindcss";
+
+/* ========================================
+   GLOBAL THEME
+======================================== */
 
 :root {
   --background: #ffffff;
   --foreground: #171717;
+
+  --brand-burgundy: #49131d;
+  --brand-cream: #faf3e7;
+  --brand-gold: #ffc85c;
+  --brand-fire: #ff6a21;
+  --brand-orange: #e94b20;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+/* ========================================
+   BODY
+======================================== */
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
 }
+
+/* ========================================
+   SMOOTH SCROLL
+======================================== */
 
 html {
   scroll-behavior: smooth;
 }
+
+/* ========================================
+   HERO FOOD PLATE ANIMATIONS
+======================================== */
+
+/* Individual food plate rotation */
+.food-plate-spin {
+  animation: plateRotate 18s linear infinite;
+  transform-origin: center center;
+}
+
+/* Selected food plate */
+.food-plate-spin-active {
+  animation: plateRotate 7s linear infinite;
+  transform-origin: center center;
+}
+
+/* Plate rotation */
+@keyframes plateRotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Fire glow pulse */
+@keyframes fireGlow {
+  0% {
+    opacity: 0.45;
+    filter: blur(8px);
+  }
+
+  50% {
+    opacity: 0.9;
+    filter: blur(13px);
+  }
+
+  100% {
+    opacity: 0.45;
+    filter: blur(8px);
+  }
+}
+
+/* ========================================
+   REDUCED MOTION ACCESSIBILITY
+======================================== */
 
 @media (prefers-reduced-motion: reduce) {
   html {
