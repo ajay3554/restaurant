@@ -1,7 +1,6 @@
 "use client";
 
 import { assetPath } from "../lib/asset";
-"use client";
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
