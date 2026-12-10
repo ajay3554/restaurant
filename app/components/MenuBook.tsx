@@ -1,3 +1,4 @@
+import { assetPath } from "../lib/asset";
 
 "use client";
 
@@ -15,7 +16,7 @@ const chapters = [
     title: "COVER",
     chinese: "烤鸡",
     subtitle: "The art of fire and flavour.",
-    image: "/images/coq-roti.jpg",
+    image: assetPath("/images/coq-roti.jpg"),
     dishes: [
       { name: "Our Philosophy", description: "Fresh ingredients, honest cooking", price: "" },
       { name: "Slow Roasting", description: "Golden, tender and full of flavour", price: "" },
@@ -25,7 +26,7 @@ const chapters = [
     title: "ROAST",
     chinese: "烤鸡",
     subtitle: "Slow roasted. Perfectly golden.",
-    image: "/images/coq-roti.jpg",
+    image: assetPath("/images/coq-roti.jpg"),
     dishes: [
       { name: "Coq rôti", description: "Whole signature roasted chicken", price: "₹1,090" },
       { name: "Coq rôti signature", description: "Our special house roasted chicken", price: "₹1,190" },
@@ -38,7 +39,7 @@ const chapters = [
     title: "SIGNATURE",
     chinese: "招牌菜",
     subtitle: "Our chef's favourite creations.",
-    image: "/images/coq-signature.jpg",
+    image: assetPath("/images/coq-signature.jpg"),
     dishes: [
       { name: "The Fire Feast", description: "Signature roast with crispy sides", price: "₹1,490" },
       { name: "Signature Roast Box", description: "Golden chicken and house flavours", price: "₹1,190" },
@@ -50,7 +51,7 @@ const chapters = [
     title: "CHICKEN",
     chinese: "鸡肉",
     subtitle: "Fresh from our kitchen.",
-    image: "/images/coq-cuisses.jpg",
+    image: assetPath("/images/coq-cuisses.jpg"),
     dishes: [
       { name: "Roasted Chicken", description: "Herb roasted chicken", price: "₹490" },
       { name: "Golden Drumsticks", description: "Crispy golden chicken legs", price: "₹390" },
@@ -61,7 +62,7 @@ const chapters = [
     title: "RICE",
     chinese: "米饭",
     subtitle: "Comfort in every grain.",
-    image: "/images/coq-demi.jpg",
+    image: assetPath("/images/coq-demi.jpg"),
     dishes: [
       { name: "Signature Rice", description: "Fragrant house special rice", price: "₹245" },
       { name: "Chicken Rice Bowl", description: "Chicken served over rice", price: "₹345" },
