@@ -1,8 +1,14 @@
-
 import type { NextConfig } from "next";
 
+const repoName = "restaurant";
+
 const nextConfig: NextConfig = {
-  allowedDevOrigins: ["127.0.0.1", "localhost"],
+  output: "export",
+  basePath: process.env.NODE_ENV === "production" ? `/${repoName}` : "",
+  images: {
+    unoptimized: true,
+  },
+  trailingSlash: true,
 };
 
 export default nextConfig;
