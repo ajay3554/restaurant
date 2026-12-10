@@ -1,7 +1,6 @@
 "use client";
 
 import { assetPath } from "../lib/asset";
-"use client";
 
 import { motion } from "framer-motion";
 import { ArrowRight, Star, Flame } from "lucide-react";
