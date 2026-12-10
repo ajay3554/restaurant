@@ -1,5 +1,6 @@
-import { assetPath } from "../lib/asset";
+"use client";
 
+import { assetPath } from "../lib/asset";
 "use client";
 
 import { motion } from "framer-motion";
