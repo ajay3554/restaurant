@@ -1,3 +1,4 @@
+import { assetPath } from "../lib/asset";
 
 "use client";
 
@@ -14,7 +15,7 @@ const combos = [
     reviews: "128",
     price: 1490,
     oldPrice: 1890,
-    image: "/images/coq-signature.jpg",
+    image: assetPath("/images/coq-signature.jpg"),
   },
   {
     id: 2,
@@ -25,7 +26,7 @@ const combos = [
     reviews: "96",
     price: 1190,
     oldPrice: 1490,
-    image: "/images/coq-roti.jpg",
+    image: assetPath("/images/coq-roti.jpg"),
   },
   {
     id: 3,
@@ -36,7 +37,7 @@ const combos = [
     reviews: "84",
     price: 1690,
     oldPrice: 2190,
-    image: "/images/coq-demi.jpg",
+    image: assetPath("/images/coq-demi.jpg"),
   },
   {
     id: 4,
@@ -47,7 +48,7 @@ const combos = [
     reviews: "112",
     price: 2490,
     oldPrice: 3190,
-    image: "/images/coq-cuisses.jpg",
+    image: assetPath("/images/coq-cuisses.jpg"),
   },
 ];
 
@@ -92,11 +93,11 @@ export default function Kitchen() {
           loop
           playsInline
           preload="metadata"
-          poster="/images/coq-signature.jpg"
+          poster={assetPath("/images/coq-signature.jpg")}
           className="absolute inset-0 h-full w-full object-cover"
         >
           <source
-            src="/videos/wok-station.mp4"
+            src={assetPath("/videos/wok-station.mp4")}
             type="video/mp4"
           />
         </video>
